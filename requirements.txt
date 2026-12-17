@@ -1,0 +1,8 @@
+# 源码版运行/打包所需依赖（exe 版无需安装任何东西，双击即用）
+PyQt6>=6.6
+pyinstaller>=6.0
+
+# 说明：
+# - exe 版：打包后运行 dist/批量文件整理小工具.exe，零依赖。
+# - 源码版：pip install -r requirements.txt 后运行 python app_qt.py。
+# - 重新打包：python 打包exe.py
