@@ -1,5 +1,5 @@
 rem Copyright (c) 2026 softwareSkycmd
-rem 个人非商业用途免费；商业使用须另行授权，详见 LICENSE。
+rem 协议：PolyForm Noncommercial License 1.0.0，详见 LICENSE。
 @echo off
 chcp 65001 >nul
 title 批量文件整理小工具

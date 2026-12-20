@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 # Copyright (c) 2026 softwareSkycmd
-# 个人非商业用途免费；商业使用须另行授权，详见 LICENSE。
+# 协议：PolyForm Noncommercial License 1.0.0，详见 LICENSE。
 """一键重新打包 exe。需先安装 pyinstaller 与 pyqt6。"""
 
 import subprocess
