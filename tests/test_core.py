@@ -1,3 +1,5 @@
+# Copyright (c) 2026 softwareSkycmd
+# 个人非商业用途免费；商业使用须另行授权，详见 LICENSE。
 """核心逻辑自测：只依赖标准库，python tests/test_core.py 直接跑。"""
 import os
 import sys
